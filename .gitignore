@@ -1,0 +1,20 @@
+# Entornos virtuales y caché de Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Secretos y variables de entorno (NUNCA subir claves API)
+.env
+.streamlit/secrets.toml
+
+# Archivos del sistema operativo y editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Opcional: si data/raw/ contiene archivos muy pesados (>50 MB), descomenta la línea siguiente
+# data/raw/*
+# !data/raw/.gitkeep

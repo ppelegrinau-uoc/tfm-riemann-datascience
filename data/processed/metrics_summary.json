@@ -1,0 +1,83 @@
+{
+  "pi1_precision_benchmark": [
+    {
+      "height_T": 10000.0,
+      "theoretical_gap": 0.8522504686371578,
+      "float64_diff": 0.8522504686370667,
+      "relative_error_float64": 1.0692758533413749e-13
+    },
+    {
+      "height_T": 100000000.0,
+      "theoretical_gap": 0.378897647789709,
+      "float64_diff": 0.37889765202999115,
+      "relative_error_float64": 1.119110178022043e-08
+    },
+    {
+      "height_T": 1000000000000.0,
+      "theoretical_gap": 0.24359904690629247,
+      "float64_diff": 0.24365234375,
+      "relative_error_float64": 0.00021878921278392212
+    },
+    {
+      "height_T": 100000000000000.0,
+      "theoretical_gap": 0.20669518903256812,
+      "float64_diff": 0.203125,
+      "relative_error_float64": 0.01727272438840159
+    },
+    {
+      "height_T": 1e+16,
+      "theoretical_gap": 0.17950170993037276,
+      "float64_diff": 0.0,
+      "relative_error_float64": 1.0
+    }
+  ],
+  "global_goodness_of_fit": {
+    "n_samples": 349524,
+    "mean_spacing": 0.9999994795018157,
+    "std_spacing": 0.40405765953881456,
+    "skewness": 0.4756769919782651,
+    "kurtosis": 0.1434722913959816,
+    "ks_stat_gue": 0.01616461771431149,
+    "ks_pvalue_gue": 9.216842099882935e-80,
+    "ad_stat_gue": 254.95150540221948,
+    "ks_stat_poisson": 0.29511381487706956,
+    "ks_pvalue_poisson": 0.0,
+    "ad_stat_poisson": 56399.81840481027
+  },
+  "pi2_height_evolution": {
+    "low_T_regime": {
+      "n_samples": 174762,
+      "mean_spacing": 1.0000008134200125,
+      "std_spacing": 0.40242726627203257,
+      "skewness": 0.47822138678945436,
+      "kurtosis": 0.14322131962902196,
+      "ks_stat_gue": 0.017995263996819583,
+      "ks_pvalue_gue": 1.3683761073719116e-49,
+      "ad_stat_gue": 153.4617979073082,
+      "ks_stat_poisson": 0.29674943962777145,
+      "ks_pvalue_poisson": 0.0,
+      "ad_stat_poisson": 28391.49145453988
+    },
+    "high_T_regime": {
+      "n_samples": 174762,
+      "mean_spacing": 0.999998145583619,
+      "std_spacing": 0.40568150046708945,
+      "skewness": 0.4731706315977482,
+      "kurtosis": 0.14331408405492008,
+      "ks_stat_gue": 0.014482565495021332,
+      "ks_pvalue_gue": 2.863608712498594e-32,
+      "ad_stat_gue": 104.40055478963768,
+      "ks_stat_poisson": 0.2935413896338106,
+      "ks_pvalue_poisson": 0.0,
+      "ad_stat_poisson": 28009.550256047747
+    }
+  },
+  "anomaly_summary": {
+    "total_windows": 69901,
+    "isolation_forest_anomalies": 3495,
+    "lof_anomalies": 3495,
+    "consensus_anomalies": 832,
+    "lehmer_candidates": 3744,
+    "pca_explained_variance_2d": 0.6801944085418601
+  }
+}
